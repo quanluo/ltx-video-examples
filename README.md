@@ -11,6 +11,15 @@ production integration.
 [Official LTX-2 source](https://github.com/Lightricks/LTX-2) ·
 [Practical documentation](https://github.com/quanluo/ltx-video-docs)
 
+## Start with the independent guides
+
+- [Install LTX-2.3 locally](https://github.com/quanluo/ltx-video-docs/blob/main/docs/getting-started/install-ltx-video-locally.md)
+  → [LTX.dev installation guide](https://ltx.dev/install-ltx-video)
+- [Understand GPU and VRAM requirements](https://github.com/quanluo/ltx-video-docs/blob/main/docs/hardware/ltx-video-gpu-requirements.md)
+  → [LTX.dev hardware guide](https://ltx.dev/ltx-gpu-requirements)
+- Return to the [LTX.dev ecosystem hub](https://github.com/quanluo/ltx-dev-ecosystem)
+  for workflows, prompts, and model comparisons.
+
 ## Planned example catalog
 
 | Example | Search intent | Verification status |
