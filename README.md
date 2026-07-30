@@ -15,16 +15,18 @@ production integration.
 
 | Example | Search intent | Verification status |
 |---|---|---|
-| `01-text-to-video-cli` | Run LTX text-to-video locally | Awaiting hardware test |
-| `02-text-to-video-python` | LTX Python example | Awaiting hardware test |
-| `03-image-to-video` | Animate an image with LTX | Awaiting hardware test |
+| [`01-text-to-video-cli`](examples/01-text-to-video-cli/README.md) | Run LTX text-to-video locally | Source-reviewed |
+| [`02-low-vram-text-to-video`](examples/02-low-vram-text-to-video/README.md) | Use FP8 and CPU offload | Source-reviewed |
+| [`03-image-to-video`](examples/03-image-to-video/README.md) | Animate an image with LTX | Source-reviewed |
 | `04-audio-to-video` | Generate synchronized audio-video | Awaiting hardware test |
 | `05-keyframe-interpolation` | Interpolate video keyframes | Awaiting hardware test |
 | `06-low-vram-offload` | Run LTX with lower VRAM | Awaiting hardware test |
 | `07-lora-training-minimal` | Train an LTX LoRA | Awaiting hardware test |
 
-Unverified recipes are not published as working examples. See
-[`examples/README.md`](examples/README.md) for the required recipe contract.
+These recipes were checked against LTX-2 source commit
+[`9377758`](https://github.com/Lightricks/LTX-2/commit/9377758131b1ffde4b7f766804590a6617bf2ab9).
+They were not independently executed by LTX.dev, so no runtime or VRAM result is
+claimed. See [`examples/README.md`](examples/README.md) for the recipe contract.
 
 ## Reproducibility standard
 
