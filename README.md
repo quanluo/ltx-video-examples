@@ -9,6 +9,8 @@ and production integration, connected to LTX.dev’s hosted multi-model paths.
 
 [Generate on LTX.dev](https://ltx.dev/studio/text-to-video) ·
 [Documentation](https://github.com/quanluo/ltx-video-docs) ·
+[Developer guide](https://github.com/quanluo/ltx-video-docs/blob/main/docs/developers/ltx-developer-guide.md) ·
+[API integration guide](https://github.com/quanluo/ltx-video-docs/blob/main/docs/developers/ltx-api-guide.md) ·
 [Workflows](https://github.com/quanluo/ltx-comfyui-workflows) ·
 [Prompts](https://github.com/quanluo/ltx-video-prompts)
 
@@ -30,6 +32,8 @@ contract.
 - [Compare open-weight video models](https://github.com/quanluo/ltx-video-docs/blob/main/docs/comparisons/open-source-ai-video-models.md)
 - [Browse the workflow library](https://github.com/quanluo/ltx-video-docs/blob/main/docs/workflows/ltx-workflow-library.md)
 - [Read the LTX.dev vs Runway guide](https://github.com/quanluo/ltx-video-docs/blob/main/docs/comparisons/ltx-dev-vs-runway.md)
+- [Build an asynchronous AI video application](https://github.com/quanluo/ltx-video-docs/blob/main/docs/developers/build-ai-video-app-with-ltx-api.md)
+- [Compare AI video options for developers](https://github.com/quanluo/ltx-video-docs/blob/main/docs/comparisons/ai-video-generators-for-developers.md)
 
 ## Source basis
 
@@ -47,4 +51,3 @@ tokens, private inputs, or media you do not have permission to redistribute.
 
 Original repository content is available under the [MIT License](LICENSE).
 Models and dependencies retain their own licenses.
-
