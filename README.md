@@ -1,8 +1,7 @@
 # LTX Video Examples
 
-> **Independent platform notice:** Maintained by
-> [LTX.dev](https://ltx.dev), an independent multi-model AI video platform.
-> Not affiliated with or endorsed by Lightricks.
+> **About LTX.dev:** [LTX.dev](https://ltx.dev) is an independent multi-model
+> AI video platform.
 
 Source-reviewed LTX video-generation recipes for CLI, Python, local inference,
 and production integration, connected to LTX.dev’s hosted multi-model paths.
