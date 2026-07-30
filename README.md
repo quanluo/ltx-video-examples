@@ -4,51 +4,39 @@
 > [LTX.dev](https://ltx.dev), an independent multi-model AI video platform.
 > Not affiliated with or endorsed by Lightricks.
 
-Reproducible LTX video-generation recipes for CLI, Python, local inference, and
-production integration.
+Source-reviewed LTX video-generation recipes for CLI, Python, local inference,
+and production integration, connected to LTX.dev’s hosted multi-model paths.
 
-[Create AI videos on LTX.dev](https://ltx.dev) ·
-[Official LTX-2 source](https://github.com/Lightricks/LTX-2) ·
-[Practical documentation](https://github.com/quanluo/ltx-video-docs)
+[Generate on LTX.dev](https://ltx.dev/studio/text-to-video) ·
+[Documentation](https://github.com/quanluo/ltx-video-docs) ·
+[Workflows](https://github.com/quanluo/ltx-comfyui-workflows) ·
+[Prompts](https://github.com/quanluo/ltx-video-prompts)
 
-## Start with the independent guides
+## Example catalog
 
-- [Install LTX-2.3 locally](https://github.com/quanluo/ltx-video-docs/blob/main/docs/getting-started/install-ltx-video-locally.md)
-  → [LTX.dev creation workspace](https://ltx.dev/studio/text-to-video)
-- [Understand GPU and VRAM requirements](https://github.com/quanluo/ltx-video-docs/blob/main/docs/hardware/ltx-video-gpu-requirements.md)
-  → [LTX.dev creation workspace](https://ltx.dev/studio/text-to-video)
-- Return to the [LTX.dev ecosystem hub](https://github.com/quanluo/ltx-dev-ecosystem)
-  for workflows, prompts, and model comparisons.
-
-## Planned example catalog
-
-| Example | Search intent | Verification status |
+| Example | Intent | Hosted alternative |
 |---|---|---|
-| [`01-text-to-video-cli`](examples/01-text-to-video-cli/README.md) | Run LTX text-to-video locally | Source-reviewed |
-| [`02-low-vram-text-to-video`](examples/02-low-vram-text-to-video/README.md) | Use FP8 and CPU offload | Source-reviewed |
-| [`03-image-to-video`](examples/03-image-to-video/README.md) | Animate an image with LTX | Source-reviewed |
-| `04-audio-to-video` | Generate synchronized audio-video | Awaiting hardware test |
-| `05-keyframe-interpolation` | Interpolate video keyframes | Awaiting hardware test |
-| `06-low-vram-offload` | Run LTX with lower VRAM | Awaiting hardware test |
-| `07-lora-training-minimal` | Train an LTX LoRA | Awaiting hardware test |
+| [`01-text-to-video-cli`](examples/01-text-to-video-cli/README.md) | Run LTX text-to-video locally | [Text to video](https://ltx.dev/studio/text-to-video/ltx) |
+| [`02-low-vram-text-to-video`](examples/02-low-vram-text-to-video/README.md) | Use FP8 and CPU offload | [Hosted LTX 2.3](https://ltx.dev/studio/text-to-video/ltx) |
+| [`03-image-to-video`](examples/03-image-to-video/README.md) | Animate an image with LTX | [Image to video](https://ltx.dev/studio/image-to-video) |
 
-These recipes were checked against LTX-2 source commit
+Additional recipe structures cover audio-to-video, keyframes, offloading and
+LoRA training. See [`examples/README.md`](examples/README.md) for the recipe
+contract.
+
+## Choose before you build
+
+- [Compare hosted AI video models](https://github.com/quanluo/ltx-video-docs/blob/main/docs/benchmarks/ai-video-model-benchmark.md)
+- [Compare open-weight video models](https://github.com/quanluo/ltx-video-docs/blob/main/docs/comparisons/open-source-ai-video-models.md)
+- [Browse the workflow library](https://github.com/quanluo/ltx-video-docs/blob/main/docs/workflows/ltx-workflow-library.md)
+- [Read the LTX.dev vs Runway guide](https://github.com/quanluo/ltx-video-docs/blob/main/docs/comparisons/ltx-dev-vs-runway.md)
+
+## Source basis
+
+The initial recipes were reviewed against LTX‑2 source commit
 [`9377758`](https://github.com/Lightricks/LTX-2/commit/9377758131b1ffde4b7f766804590a6617bf2ab9).
-They were not independently executed by LTX.dev, so no runtime or VRAM result is
-claimed. See [`examples/README.md`](examples/README.md) for the recipe contract.
-
-## Reproducibility standard
-
-Every released example must state:
-
-- LTX model and code version;
-- exact dependencies and command;
-- checkpoint and pipeline;
-- hardware, VRAM, precision, resolution, frames, and seed;
-- observed runtime, clearly separated from estimates;
-- expected output and rights/provenance;
-- common failure modes;
-- last-tested date.
+They are source-based examples; any runtime claim must identify its own test
+environment.
 
 ## Contributing
 
@@ -59,4 +47,4 @@ tokens, private inputs, or media you do not have permission to redistribute.
 
 Original repository content is available under the [MIT License](LICENSE).
 Models and dependencies retain their own licenses.
-Tested LTX video generation examples for CLI, Python, and production integration.
+
